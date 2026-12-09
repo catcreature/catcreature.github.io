@@ -11,15 +11,16 @@
 <main>
   <header>
     <h1>Privacy policy</h1>
-    <p class="lede">YT Calendar for Android &middot; last updated 4 December 2026</p>
+    <p class="lede">YT Calendar for Android &middot; last updated 9 December 2026</p>
   </header>
 
   <div class="card">
     <p><strong>In one paragraph:</strong> YT Calendar reads your own YouTube channel with your
       permission, keeps what it reads on your phone, and sends it nowhere. There is no server, no
-      account, no analytics and no advertising. It cannot change anything on your channel, because
-      it only ever asks for read-only permission. Signing out, or uninstalling the app, deletes
-      everything it kept.</p>
+      account, no analytics and no advertising. Two things it can change on your channel: the publish
+      time of a draft you pick yourself, and a reply you type to a comment. It asks for permission for
+      each at the moment you use it &mdash; never when you sign in. Signing out, or uninstalling the
+      app, deletes everything it kept.</p>
   </div>
 
   <h2>Who this is about</h2>
@@ -32,10 +33,11 @@
   <ul>
     <li><strong>View your YouTube account</strong> (<span class="small">youtube.readonly</span>)
       &mdash; your channel's name, picture, handle and subscriber count, and the list of your
-      uploads with their titles, thumbnails, publish times, privacy status, lengths, and their view,
+      uploads with their titles, descriptions, thumbnails, publish times, privacy status, lengths, and their view,
       like and comment counts. Comments are read only while you have a video's comment screen open, or
       the <em>To answer</em> list, which reads the newest comments on all of your uploads to show the
-      ones you haven't replied to. Comments are never stored.</li>
+      ones you haven't replied to &mdash; both need the comments permission below. Comments are never
+      stored.</li>
     <li><strong>View YouTube Analytics reports for your YouTube content</strong>
       (<span class="small">yt-analytics.readonly</span>) &mdash; views and estimated watch time for
       your channel, for the last 28 days and since the channel started; subscribers gained and lost
@@ -44,9 +46,41 @@
       channel started. These are the numbers in the account sheet, including its estimate of how close
       the channel is to the YouTube Partner Program, and the Views tab's order by subscribers.</li>
   </ul>
+  <p>There are two more permissions, each asked for only when you use the feature it is for:</p>
+  <ul>
+    <li><strong>Manage your YouTube account</strong> (<span class="small">youtube</span>) &mdash;
+      asked for the first time you give an upload a publish time, and never at sign-in. You reach
+      that by tapping a day with nothing on it on the <em>Month</em> tab and choosing one of your
+      uploads that has never been published. The app uses it for one call: setting that upload's
+      publish time, with its privacy left at private, which is what scheduling means on YouTube.
+      In the same call it sets the title and the description <em>if you changed them in that
+      screen</em> &mdash; leave them as they are and they are not sent at all. Everything else about
+      the upload is read first and written back unchanged, so nothing else about it moves. This is
+      the narrowest permission Google offers for that; it would also allow deleting videos and
+      changing uploads you never opened, which the app never does and has no screen for. If you
+      never schedule anything, you are never asked for it, and the rest of the app works without
+      it.</li>
+    <li><strong>See, edit and permanently delete your YouTube videos, ratings, comments and
+      captions</strong> (<span class="small">youtube.force-ssl</span>) &mdash; asked for the first
+      time you open a comment screen or answer a comment. YouTube hands comments to nothing narrower:
+      this one permission is needed even to <em>read</em> them, which is why the app could not show
+      them at all before. It is used for exactly two things: reading the comments on your uploads
+      while you have one of those screens open, and posting a reply you typed, as your channel. The
+      app never edits or deletes a comment, never rates anything, and never touches a video with it,
+      and it has no screen that could. Comments are still never stored. If you never open a comment
+      screen, you are never asked for it.</li>
+  </ul>
   <p>It asks for nothing else. It does not read your Google profile beyond the channel, your email,
     your contacts, your files, your location, your other Google services, or anything belonging to
-    any channel that is not yours.</p>
+    any channel that is not yours. It never uploads or deletes a video, never changes a thumbnail,
+    and never deletes or edits a comment. The only things it ever writes are the publish time, title
+    and description of an upload you picked and typed into yourself, and a reply you typed and sent
+    yourself.</p>
+
+  <p>The title and description the app offers you are worked out on the phone from your own
+    uploads &mdash; the hashtags you use most across your last sixty released videos, and a
+    description you have already written more than once. Nothing is generated, and nothing about
+    your channel is sent anywhere to produce them.</p>
 
   <h2>Where that data goes</h2>
   <ul>
