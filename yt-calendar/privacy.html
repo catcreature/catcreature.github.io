@@ -11,7 +11,7 @@
 <main>
   <header>
     <h1>Privacy policy</h1>
-    <p class="lede">YT Calendar for Android &middot; last updated 9 December 2026</p>
+    <p class="lede">YT Calendar for Android &middot; last updated 10 December 2026</p>
   </header>
 
   <div class="card">
@@ -34,7 +34,14 @@
     <li><strong>View your YouTube account</strong> (<span class="small">youtube.readonly</span>)
       &mdash; your channel's name, picture, handle and subscriber count, and the list of your
       uploads with their titles, descriptions, thumbnails, publish times, privacy status, lengths, and their view,
-      like and comment counts. Comments are read only while you have a video's comment screen open, or
+      like and comment counts. It also reads your channel's own settings &mdash; its keywords, the
+      trailer shown to people who haven't subscribed, its country and language, whether it may upload
+      videos over fifteen minutes, and whether it is set as made for children &mdash; which the
+      account sheet shows and the app never changes. The same permission reads, when you open the
+      <em>Who subscribed</em> screen and only then, the names and pictures of the subscribers YouTube
+      is willing to name: it hands over only the people whose subscriptions are public, and it caps
+      how many it will list, so that screen is never everybody. Those names are shown while the
+      screen is open and <strong>never stored on your phone</strong>. Comments are read only while you have a video's comment screen open, or
       the <em>To answer</em> list, which reads the newest comments on all of your uploads to show the
       ones you haven't replied to &mdash; both need the comments permission below. Comments are never
       stored.</li>
@@ -55,7 +62,11 @@
       publish time, with its privacy left at private, which is what scheduling means on YouTube.
       In the same call it sets the title and the description <em>if you changed them in that
       screen</em> &mdash; leave them as they are and they are not sent at all. Everything else about
-      the upload is read first and written back unchanged, so nothing else about it moves. This is
+      the upload is read first and written back unchanged, so nothing else about it moves. From
+      version 0.32.0 the <em>List</em> tab can also do this for several uploads in one go
+      (<em>Fill the empty days</em>): it shows you which upload would go on which day, at what time,
+      before anything is sent, and then makes exactly that same one call per upload, up to fourteen.
+      It never chooses uploads or days you have not seen on that screen. This is
       the narrowest permission Google offers for that; it would also allow deleting videos and
       changing uploads you never opened, which the app never does and has no screen for. If you
       never schedule anything, you are never asked for it, and the rest of the app works without
@@ -128,6 +139,8 @@
   <ul>
     <li>The copy on your phone is replaced each time the app refreshes; the history drops readings as
       they pass ten days old, apart from each upload's first week, and a title change after a month.</li>
+    <li>Comments and subscriber names are never written to that copy, or to any file: they are read
+      when their screen is opened and are gone when the app closes.</li>
     <li><strong>Sign out</strong> in the app deletes that copy and the history, and revokes the app's access to your
       Google account at the same time.</li>
     <li><strong>Uninstalling</strong> the app removes everything it stored.</li>
