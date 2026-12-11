@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>alarmU &mdash; Privacy policy</title>
+<meta name="description" content="What alarmU keeps about you, who can see it, and how to have all of it deleted.">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<main>
+  <header>
+    <h1>Privacy policy</h1>
+    <p class="lede">alarmU for Android &middot; last updated 11 December 2026</p>
+  </header>
+
+  <div class="card">
+    <p><strong>In one paragraph:</strong> alarmU is an alarm clock for two people, where only your
+      buddy can switch your alarm off. To do that it has to keep your alarms and your messages on a
+      server, so it does: a name you type, your time zone, your alarms, when they rang, and the
+      chat between the two of you. There is no email address and no password &mdash; the app signs
+      your phone in anonymously, and the sign-in lives only on that phone. Only you and your buddy
+      can read any of it. There is no advertising, no analytics and no tracking of any kind, and
+      nothing is sold or shared with anyone. You can delete all of it from inside the app, in one
+      tap and a confirmation.</p>
+  </div>
+
+  <h2>Who this is about</h2>
+  <p>alarmU is an Android app published by <strong>catcreature</strong>, an individual developer.
+    This policy covers the app and this page. There is no company behind it and no staff.</p>
+
+  <h2>There is no account to make</h2>
+  <p>The app does not ask for an email address, a phone number, a password or a social sign-in. On
+    first launch it signs the phone in <strong>anonymously</strong>: the server issues a random
+    identifier and the phone keeps the resulting sign-in. Nothing in that identifier points back to
+    you, and it is never linked to any other identifier. Clearing the app's data, or uninstalling
+    it, ends that sign-in for good &mdash; the identifier cannot be recovered, and you would link
+    with your buddy again from scratch.</p>
+
+  <h2>What is kept on the server</h2>
+  <p>The server is a <a href="https://supabase.com/privacy">Supabase</a> project run by the
+    developer. It holds, for each person:</p>
+  <ul>
+    <li><strong>A display name</strong> &mdash; whatever you type on the buddy screen. It starts as
+      &ldquo;Friend&rdquo;. Use a nickname if you would rather: nothing checks it.</li>
+    <li><strong>Your time zone</strong>, so an alarm your buddy sets for you rings at your own
+      morning rather than at theirs.</li>
+    <li><strong>A push token for the phone</strong>, issued by Google's Firebase Cloud Messaging.
+      It is how the other phone's alarm can reach yours.</li>
+    <li><strong>Your alarms</strong> &mdash; the time, which days repeat, the label you give them,
+      how long the backup switch-off waits, who they ring for, and whether each of you has agreed to
+      them.</li>
+    <li><strong>What happened when one rang</strong> &mdash; when it started, how many times the
+      sleeper pinged their buddy, who switched it off and when, and whether the backup switch-off
+      was used.</li>
+    <li><strong>The chat between the two of you</strong> &mdash; the words you send, up to 2,000
+      characters each, with the time they were sent. The app shows the most recent 300.</li>
+    <li><strong>Invite codes</strong> you create, which stop working after 24 hours, and the times
+      a wrong code was entered on your phone, which is how the app stops someone guessing codes.</li>
+    <li><strong>Reports</strong>, if you report your buddy: the reason you picked, and which pair it
+      was about.</li>
+  </ul>
+  <p>That is the whole list. There is no contact list, no photo, no microphone, no location and no
+    advertising identifier anywhere in the app. The app asks for no location permission and no
+    contacts permission, so it could not read them if it tried.</p>
+
+  <h2>Who can see it</h2>
+  <p><strong>You and your buddy, and nobody else.</strong> The database enforces that itself, row by
+    row: a signed-in phone can read only the rows belonging to its own pair, and it cannot write a
+    row directly at all &mdash; every change goes through a server function that checks the rules
+    first. The developer, as the person who runs the project, can technically read the database; they
+    do not read people's messages, and would only look at the data behind a report or a bug if they
+    had to.</p>
+
+  <h2>What travels through Google</h2>
+  <p>Notifications are delivered by <strong>Firebase Cloud Messaging</strong>, which is Google's.
+    A notification carries what you would expect it to say: the sender's display name, and the first
+    140 characters of a chat message, or the fact that an alarm is ringing. That text passes through
+    Google's servers on the way to the other phone. Firebase Cloud Messaging is the only Google
+    service in the app: there is no Firebase Analytics, no Crashlytics and no advertising library.
+    Google's handling of it is covered by the
+    <a href="https://firebase.google.com/support/privacy">Firebase privacy policy</a>.</p>
+
+  <h2>What stays on your phone</h2>
+  <p>Each agreed alarm is also written to the phone's own storage, so that it rings on time with no
+    internet connection. The phone also remembers how far you had read in the chat, so it does not
+    announce the same message twice. Both are removed when you uninstall the app or clear its data.</p>
+
+  <h2>How long it is kept</h2>
+  <p>Alarms, ring history and messages are kept until they are deleted &mdash; there is no automatic
+    expiry, so your chat is still there next year unless you delete it. Invite codes stop working
+    after 24 hours. Unlinking from a buddy cancels the shared alarms but does not delete the messages
+    you have already sent; deleting your data does.</p>
+
+  <h2>Deleting everything</h2>
+  <p>In the app: open the buddy tab (the third one), scroll to the bottom, and tap
+    <strong>Delete everything alarmU knows about me</strong> &mdash; or, if you have not linked
+    with anyone yet, <strong>Delete my data</strong> at the bottom of the linking screen. After the confirmation, the server
+    deletes your sign-in, your name, your time zone, your push token, your alarms, your ring
+    history and your invite codes, and the app starts over as if it had just been installed. It cannot
+    be undone.</p>
+  <p><strong>The conversation goes with it, for both of you.</strong> A chat belongs to the pair of
+    you rather than to either one, and deleting your sign-in deletes the pair &mdash; so your
+    buddy's copy disappears as well, including the messages they wrote. If that is not what you
+    want, unlink instead: unlinking cancels the shared alarms and leaves the chat alone.</p>
+  <p>One thing survives, and it does not identify you: a report <em>someone else</em> made about
+    you stays on file, with your identifier removed from it.</p>
+  <p>If you cannot open the app &mdash; a lost phone, say &mdash; the
+    <a href="delete.html">deletion request page</a> explains the other route.</p>
+
+  <h2>Children</h2>
+  <p>alarmU is not directed to children, and nothing in it is designed to appeal to them.</p>
+
+  <h2>Changes</h2>
+  <p>If what the app keeps ever changes, this page changes with it, in the same release. The date at
+    the top says when it last did.</p>
+
+  <hr>
+  <footer>
+    <p><a href="../">catcreature</a> &middot; <a href="delete.html">Delete your data</a></p>
+  </footer>
+</main>
+</body>
+</html>
