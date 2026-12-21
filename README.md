@@ -13,6 +13,8 @@ name — which is also where a Google Search Console verification file has to si
 | `/` | one-line index of the apps |
 | `/yt-calendar/` | YT Calendar's home page (the OAuth "Application home page") |
 | `/yt-calendar/privacy.html` | YT Calendar's privacy policy (the OAuth "privacy policy" link) |
+| `/yt-coach/` | YT Coach's home page (the OAuth "Application home page") |
+| `/yt-coach/privacy.html` | YT Coach's privacy policy (the OAuth "privacy policy" link) |
 | `/style.css` | one stylesheet for all of it |
 
 Rules for anything added here:

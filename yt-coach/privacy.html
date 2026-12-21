@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>YT Coach &mdash; Privacy policy</title>
+<meta name="description" content="What YT Coach reads from your YouTube channel, where it keeps it (your phone, and nowhere else), and how to delete it.">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<main>
+  <header>
+    <h1>Privacy policy</h1>
+    <p class="lede">YT Coach for Android &middot; last updated 16 December 2026</p>
+  </header>
+
+  <div class="card">
+    <p><strong>In one paragraph:</strong> YT Coach reads your own YouTube channel and its analytics
+      with your permission, works out its advice on your phone, keeps what it reads on your phone, and
+      sends it nowhere. There is no server, no account, no analytics and no advertising. It never
+      changes anything on your channel. Disconnecting in the app, or uninstalling it, deletes
+      everything it kept.</p>
+  </div>
+
+  <h2>Who this is about</h2>
+  <p>YT Coach is an Android app published by <strong>catcreature</strong>, an individual developer.
+    This policy covers the app and this website. There is no company behind it and no staff: one
+    person wrote it for their own channel.</p>
+
+  <h2>What the app accesses</h2>
+  <p>When you sign in with Google, the app asks for two permissions, both read-only:</p>
+  <ul>
+    <li><strong>View your YouTube account</strong> (<span class="small">youtube.readonly</span>)
+      &mdash; your channel's name and picture, and your uploads from the last 90 days with their
+      titles, thumbnails, publish times, lengths, tags, public view, like and comment counts, and
+      whether each is public, private, unlisted or scheduled (only public uploads are analysed). It
+      also reads YouTube's public list of popular videos in one country, to show which kinds of
+      titles are trending there.</li>
+    <li><strong>View YouTube Analytics reports for your YouTube content</strong>
+      (<span class="small">yt-analytics.readonly</span>) &mdash; daily views, engaged views, watch
+      time, likes, comments, shares and subscribers, for the channel and for each upload; how long
+      people kept watching; where views came from, from which countries and on which kinds of
+      device; the search terms that led people to your uploads; and, through YouTube's Reporting
+      API, the daily report of impressions and click-through rate. To receive that report the app
+      asks YouTube, once, to start preparing it for your channel. It reads no money figures.</li>
+  </ul>
+  <p>There is one more permission, asked for only when you open the <em>Comments</em> screen and
+    tap <em>Allow</em>, never at sign-in:</p>
+  <ul>
+    <li><strong>See, edit and permanently delete your YouTube videos, ratings, comments and
+      captions</strong> (<span class="small">youtube.force-ssl</span>) &mdash; YouTube hands
+      comments to nothing narrower, so this permission is needed even to <em>read</em> them. The app
+      uses it for exactly one thing: reading the newest comment threads on your uploads when you tap
+      <em>Read the newest comments</em>. It never posts, edits or deletes a comment, never rates
+      anything and never touches a video, and it has no screen that could. If you never open
+      Comments, you are never asked for it.</li>
+  </ul>
+  <p>It asks for nothing else. It does not read your email, your contacts, your files, your
+    location, your other Google services, or anything belonging to any channel that is not yours.</p>
+
+  <h2>Where that data goes</h2>
+  <ul>
+    <li><strong>Onto your phone, and nowhere else.</strong> The app keeps what it reads in its own
+      private storage, and works out every suggestion there. The things you make in it &mdash;
+      experiments, saved titles, reports, the readings of your thumbnails &mdash; are kept beside it.</li>
+    <li><strong>There is no server.</strong> The developer has no copy of your data and no way to
+      obtain one. Nothing is uploaded, synced or shared, and Android's own backup is switched off for
+      the app.</li>
+    <li><strong>A backup file, only if you make one.</strong> Settings can save your experiments,
+      saved titles, reports and thumbnail readings to a file in a place you pick, and read it back.
+      That file holds nothing read from YouTube, and it goes only where you put it.</li>
+    <li><strong>Nothing is sold, rented or passed to anyone</strong>, for advertising or for any other
+      purpose. There are no third-party SDKs for analytics, attribution, crash reporting or
+      advertising in the app.</li>
+    <li><strong>Thumbnails and text are read on the phone.</strong> Faces and words in your
+      thumbnails are found with Google's ML Kit models bundled inside the app, and the optional AI
+      model runs on the phone too. Neither sends your images or your words anywhere.</li>
+    <li><strong>The only network connections</strong> the app makes are to Google's own
+      <span class="small">googleapis.com</span> services to read your channel, to Google's image
+      servers to show your thumbnails, to Google Play services to sign you in, and &mdash; only when
+      you tap <em>Download</em> on an AI model &mdash; to Hugging Face, to fetch that model file.
+      Nothing about you or your channel is sent in that download.</li>
+  </ul>
+
+  <h2>Limited use of Google user data</h2>
+  <p>YT Coach's use of information received from Google APIs follows the
+    <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services
+    User Data Policy</a>, including its Limited Use requirements. In practice that means the data is
+    used only to show you advice about your own channel inside the app, on your device, and for
+    nothing else. It is never used for advertising, never sold, and never transferred to anyone.</p>
+
+  <h2>Notifications and the widget</h2>
+  <p>Notifications are built and shown on the phone itself; no push service is involved. They are:
+    the weekly and monthly report being ready, a reminder an hour before your best time to post (if
+    you switch it on), a note that Google wants you to sign in again, and &mdash; if you switch it on
+    &mdash; an alert when an upload from the last two days is running well ahead of your usual. For
+    that alert the app reads the public view counters of your newest uploads about once an hour.
+    Some notifications name an upload, so a title may show on your lock screen.</p>
+  <p>The home-screen widget, if you add one, shows your last 28 days' views and subscribers and the
+    next good time to post, from what is already on the phone. It fetches nothing itself. Anyone who
+    can see your home screen can see those numbers; remove the widget to stop that.</p>
+
+  <h2>Keeping and deleting</h2>
+  <ul>
+    <li>Uploads not read again for 30 days are deleted, and so are comments, as YouTube's rules
+      require. Each sync re-reads the last week.</li>
+    <li><strong>Forget them</strong> on the Comments screen deletes every stored comment at once.</li>
+    <li><strong>Disconnect Google and delete all data</strong> in Settings deletes everything the
+      app kept, including the AI models, and revokes the app's access to your Google account at the
+      same time.</li>
+    <li><strong>Uninstalling</strong> the app removes everything it stored.</li>
+    <li>You can also withdraw the app's access at any time, with or without the app installed, at
+      <a href="https://myaccount.google.com/connections">myaccount.google.com/connections</a>.</li>
+  </ul>
+
+  <h2>This website</h2>
+  <p>These pages are static files on GitHub Pages. They set no cookies, run no scripts and load no
+    fonts or images from anywhere else. GitHub serves them and, like any web server, records
+    requests in its own logs, which the developer does not have access to.</p>
+
+  <h2>Children</h2>
+  <p>YT Coach is a tool for a YouTube channel's owner and is not directed at children. It collects
+    nothing from anyone, of any age, beyond what is described above.</p>
+
+  <h2>Changes</h2>
+  <p>If what the app reads or keeps ever changes, this page changes with it, and the date at the top
+    changes too. There is no mailing list to notify: the date is the notice.</p>
+
+  <h2>Contact</h2>
+  <p>Questions about this policy or about the app can go to the support email shown on the app's own
+    Google sign-in screen, or be raised at
+    <a href="https://github.com/catcreature/catcreature.github.io/issues">github.com/catcreature/catcreature.github.io/issues</a>.</p>
+
+  <hr>
+  <footer>
+    <p>Not affiliated with, endorsed by or sponsored by Google LLC or YouTube. YouTube is a
+      trademark of Google LLC.</p>
+    <p><a href="index.html">YT Coach</a> &middot; <a href="../">catcreature</a></p>
+  </footer>
+</main>
+</body>
+</html>
