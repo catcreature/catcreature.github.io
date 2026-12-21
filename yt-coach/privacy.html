@@ -11,7 +11,7 @@
 <main>
   <header>
     <h1>Privacy policy</h1>
-    <p class="lede">YT Coach for Android &middot; last updated 16 December 2026</p>
+    <p class="lede">YT Coach for Android &middot; last updated 21 December 2026</p>
   </header>
 
   <div class="card">
@@ -31,9 +31,12 @@
   <p>When you sign in with Google, the app asks for two permissions, both read-only:</p>
   <ul>
     <li><strong>View your YouTube account</strong> (<span class="small">youtube.readonly</span>)
-      &mdash; your channel's name and picture, and your uploads from the last 90 days with their
+      &mdash; your channel's name and picture, and <strong>your uploads</strong> with their
       titles, thumbnails, publish times, lengths, tags, public view, like and comment counts, and
-      whether each is public, private, unlisted or scheduled (only public uploads are analysed). It
+      whether each is public, private, unlisted or scheduled (only public uploads are analysed).
+      From version 0.31.0 that means <strong>every upload your channel has</strong>, not only the last
+      90 days: the newest 90 days are read first, and the ones behind them come in a hundred or so at a
+      time with each later sync, up to two thousand uploads. It
       also reads YouTube's public list of popular videos in one country, to show which kinds of
       titles are trending there.</li>
     <li><strong>View YouTube Analytics reports for your YouTube content</strong>
@@ -42,7 +45,12 @@
       people kept watching; where views came from, from which countries and on which kinds of
       device; the search terms that led people to your uploads; and, through YouTube's Reporting
       API, the daily report of impressions and click-through rate. To receive that report the app
-      asks YouTube, once, to start preparing it for your channel. It reads no money figures.</li>
+      asks YouTube, once, to start preparing it for your channel. It reads no money figures.
+      For an upload older than 90 days it reads the first 28 days of it day by day and then its
+      whole-life totals &mdash; views, watch time and YouTube's own average view duration &mdash;
+      rather than every day of its life, which on an old channel would be hundreds of thousands of
+      rows. The app also keeps a note of <em>what it has already read</em> of each upload, so that a
+      later sync knows where to carry on.</li>
   </ul>
   <p>There is one more permission, asked for only when you open the <em>Comments</em> screen and
     tap <em>Allow</em>, never at sign-in:</p>
@@ -62,13 +70,18 @@
   <ul>
     <li><strong>Onto your phone, and nowhere else.</strong> The app keeps what it reads in its own
       private storage, and works out every suggestion there. The things you make in it &mdash;
-      experiments, saved titles, reports, the readings of your thumbnails &mdash; are kept beside it.</li>
+      experiments, saved titles, reports, the readings of your thumbnails &mdash; are kept beside it.
+      So are the last few titles you typed into the title checker, and any title ideas it has made for
+      you, so that they are still there when you come back.</li>
     <li><strong>There is no server.</strong> The developer has no copy of your data and no way to
       obtain one. Nothing is uploaded, synced or shared, and Android's own backup is switched off for
       the app.</li>
-    <li><strong>A backup file, only if you make one.</strong> Settings can save your experiments,
-      saved titles, reports and thumbnail readings to a file in a place you pick, and read it back.
-      That file holds nothing read from YouTube, and it goes only where you put it.</li>
+    <li><strong>A backup file, only if you make one.</strong> Settings can save the things you made
+      in the app &mdash; your experiments, saved titles, thumbnail readings and the reports already
+      written &mdash; to a file in a place you pick, and read it back. They are the one thing here a
+      sync cannot fetch again. It holds no rows read from YouTube and none of your uploads' titles,
+      though a report that is already written quotes your own figures in its words, because that is
+      what a report is. It goes only where you put it.</li>
     <li><strong>Nothing is sold, rented or passed to anyone</strong>, for advertising or for any other
       purpose. There are no third-party SDKs for analytics, attribution, crash reporting or
       advertising in the app.</li>
@@ -97,8 +110,11 @@
     that alert the app reads the public view counters of your newest uploads about once an hour.
     Some notifications name an upload, so a title may show on your lock screen.</p>
   <p>The home-screen widget, if you add one, shows your last 28 days' views and subscribers and the
-    next good time to post, from what is already on the phone. It fetches nothing itself. Anyone who
-    can see your home screen can see those numbers; remove the widget to stop that.</p>
+    next good time to post, from what is already on the phone. It draws itself from that copy and
+    fetches nothing on its own &mdash; but from version 0.29.0 it carries a <strong>refresh mark, and
+    tapping that runs a real sync</strong>, the same one the app runs, reading the same things from
+    YouTube. Nothing else on the widget fetches anything. Anyone who can see your home screen can see
+    those numbers; remove the widget to stop that.</p>
 
   <h2>Keeping and deleting</h2>
   <ul>
@@ -112,6 +128,12 @@
     <li>You can also withdraw the app's access at any time, with or without the app installed, at
       <a href="https://myaccount.google.com/connections">myaccount.google.com/connections</a>.</li>
   </ul>
+
+  <h2>Links it hands to your browser</h2>
+  <p>Some screens hand a link to whatever browser or app you have set for it &mdash; an upload or a
+    comment on YouTube, a comment thread in YouTube Studio, a search term on YouTube. The app sends
+    nothing itself when you tap one; it passes the address on, and from there it is between you and
+    that app. Nothing is handed over unless you tap it.</p>
 
   <h2>This website</h2>
   <p>These pages are static files on GitHub Pages. They set no cookies, run no scripts and load no
