@@ -11,17 +11,19 @@
 <main>
   <header>
     <h1>Privacy policy</h1>
-    <p class="lede">YT Calendar for Android &middot; last updated 21 December 2026</p>
+    <p class="lede">YT Calendar for Android &middot; last updated 22 December 2026</p>
   </header>
 
   <div class="card">
     <p><strong>In one paragraph:</strong> YT Calendar reads your own YouTube channel with your
-      permission, keeps what it reads on your phone, and sends it nowhere. There is no server, no
-      account, no analytics and no advertising. Three things it can change on your channel: the publish
-      time of a draft you pick yourself, the title and description of an upload that has not gone out
-      yet, and a reply you type to a comment. It asks for permission for
-      each at the moment you use it &mdash; never when you sign in. Signing out, or uninstalling the
-      app, deletes everything it kept.</p>
+      permission and keeps what it reads on your phone. There is no server, no account and no
+      advertising, and nothing it reads leaves the phone unless you press the button that sends it.
+      Google's own library for translating comments, which is part of the app, reports how it is used to
+      Google (<a href="#translate">below</a>). Three things the app can change on your channel: the
+      publish time of a draft, the title and description of an upload that has not gone out yet, and a
+      reply to a comment. You see each one before it is sent, and it asks for permission for each at the
+      moment you use it &mdash; never when you sign in. Signing out, or uninstalling the app, deletes
+      everything it kept about your channel.</p>
   </div>
 
   <h2>Who this is about</h2>
@@ -34,11 +36,12 @@
   <ul>
     <li><strong>View your YouTube account</strong> (<span class="small">youtube.readonly</span>)
       &mdash; your channel's name, picture, handle and subscriber count, and the list of your
-      uploads with their titles, descriptions, thumbnails, publish times, privacy status, lengths, and their view,
+      uploads with their titles, descriptions, thumbnails, publish times, privacy status, lengths, the
+      shape of the picture (which is how the app tells a Short from a video), and their view,
       like and comment counts. It also reads your channel's own settings &mdash; its keywords, the
       trailer shown to people who haven't subscribed, its country and language, whether it may upload
       videos over fifteen minutes, and whether it is set as made for children &mdash; which the
-      account sheet shows and the app never changes. The same permission reads, when you open the
+      <em>Channel</em> tab shows and the app never changes. The same permission reads, when you open the
       <em>Who subscribed</em> screen and only then, the names and pictures of the subscribers YouTube
       is willing to name: it hands over only the people whose subscriptions are public, and it caps
       how many it will list, so that screen is never everybody. Those names are shown while the
@@ -51,7 +54,7 @@
       your channel, for the last 28 days and since the channel started; subscribers gained and lost
       over the last 28 days; and views and watch time split into Shorts and other videos, over the
       last 12 months; and, for each upload, the subscribers it brought in and its views since the
-      channel started. These are the numbers in the account sheet, including its estimate of how close
+      channel started. These are the numbers on the <em>Channel</em> tab, including its estimate of how close
       the channel is to the YouTube Partner Program, and the Views tab's order by subscribers.
       From version 0.66.0 it also reads your channel's views, watch time and subscribers gained and
       lost for each of the last 90 days, for the 7, 28 and 90 days on the <em>Channel</em> tab and
@@ -67,25 +70,31 @@
   <ul>
     <li><p><strong>Manage your YouTube account</strong> (<span class="small">youtube</span>) &mdash;
       asked for the first time you give an upload a publish time, and never at sign-in. You reach
-      that by tapping a day with nothing on it on the <em>Month</em> tab and choosing one of your
-      uploads that has never been published. The app uses it for one call: setting that upload's
+      that from an empty day on <em>Month</em> or <em>Upcoming</em>, an empty hour on <em>Week</em>,
+      the upload's own card, or <em>Today's plan</em>, and it is only ever for an upload that has never
+      been published. The app uses it for one call: setting that upload's
       publish time, with its privacy left at private, which is what scheduling means on YouTube.
-      In the same call it sets the title and the description <em>if you changed them in that
-      screen</em> &mdash; leave them as they are and they are not sent at all. Everything else about
+      In the same call it sets the title and the description <em>if they were changed on the screen
+      you sent it from</em> &mdash; left as they are, they are not sent at all. Everything else about
       the upload is read first and written back unchanged, so nothing else about it moves. From
-      version 0.32.0 the <em>List</em> tab can also do this for several uploads in one go
-      (<em>Fill the empty days</em>): it shows you which upload would go on which day, at what time,
-      before anything is sent, and then makes exactly that same one call per upload, up to fourteen.
-      It never chooses uploads or days you have not seen on that screen.</p>
+      version 0.32.0 the app can also do this for several uploads in one go
+      (<em>Fill the empty days</em>, on <em>Upcoming</em>): it shows you which upload would go on which
+      day, at what time, before anything is sent, and then makes exactly that same one call per upload,
+      up to fourteen &mdash; or, from version 1.39.0, up to thirty-one when you give it a range of dates.
+      From version 1.42.0 <em>Today's plan</em> does the same for one day: it works out how many
+      uploads the day's view target would take, picks drafts and times for them, and may offer each a
+      new title, made from titles and hashtags you have used before. You see every draft, every time and every
+      new title beside the old one, and can change which draft goes where, before you press the button.
+      It never sends an upload, a day or a title you have not seen on that screen.</p>
       <p>From version 0.52.0 the same permission is also used to change the <strong>title and
       description</strong> of an upload that has not gone out yet &mdash; one that is scheduled, or a
-      draft &mdash; from <em>Titles and hashtags</em> on the <em>Coming up</em> tab, or from the
+      draft &mdash; from <em>Titles and hashtags</em> on <em>Upcoming</em>, or from the
       upload's own card. An upload that has already been public is not offered, and neither is an
       unlisted one. That call sends the title and description you typed and nothing else: the publish
       time and the privacy status are <em>not in the request at all</em>, so changing a scheduled
       upload's words cannot move the day it goes out. The rest of its details are read first and
-      written back unchanged. The same screen can add or remove one hashtag across several of them at
-      once, up to twenty: it shows you every title that would change, and what it would become,
+      written back unchanged. The same screen can add or remove hashtags, one or several, across up to
+      twenty uploads at once: it shows you every title that would change, and what it would become,
       before anything is sent, and then makes that same one call per upload. It never changes an
       upload you have not seen on that screen.</p>
       <p>This is
@@ -107,22 +116,46 @@
     your contacts, your files, your location, your other Google services, or anything belonging to
     any channel that is not yours. It never uploads or deletes a video, never changes a thumbnail,
     and never deletes or edits a comment. The only things it ever writes are the publish time of a
-    draft you picked yourself, the title and description of an upload you picked that has not gone out
-    yet and typed into yourself, and a reply you typed and sent yourself.</p>
+    draft, the title and description of an upload that has not gone out yet, and a reply you typed.
+    Some of that it can suggest &mdash; which draft goes on which day, a title or a hashtag you have
+    used before &mdash; but nothing is sent until you have seen it and pressed the button for it.</p>
 
   <p>The title and description the app offers you are worked out on the phone from your own
     uploads &mdash; the hashtags you use most across your last sixty released videos, and a
     description you have already written more than once. Nothing is generated, and nothing about
     your channel is sent anywhere to produce them.</p>
 
+  <h2 id="translate">Comments in another language</h2>
+  <p>Under a comment that isn't in your phone's language the app offers <em>Translate</em>. Recognising
+    the language and, for most languages, translating it are done <strong>on your phone</strong> by
+    Google's ML Kit, and the comment is not sent anywhere. The first time you translate a language the
+    app downloads it from Google, about 30&nbsp;MB, once.</p>
+  <p><strong>Some languages it can't do</strong> &mdash; Hindi written in English letters is one &mdash;
+    and sometimes a translation fails. Then the button says <em>Google Translate</em>, and pressing it
+    <strong>does send that one comment to Google</strong>, by opening it in the Google Translate app or
+    on translate.google.com. Nothing is sent unless you press it.</p>
+  <p>ML Kit also reports to Google on its own working, encrypted on the way, for diagnostics and to see
+    how it is used: the phone's make, model and Android version, this app's name and version, an
+    identifier for this installation that is not meant to identify you or the phone, the languages
+    chosen, how long and how large each job was, and any errors. <strong>Google says it does not include the
+    text or its translation</strong>, and that it is not passed to anyone else. That comes with the
+    library: the app itself collects nothing and adds nothing to it. Google describes it on
+    <a href="https://developers.google.com/ml-kit/android-data-disclosure">its own page</a>.</p>
+
   <h2>Where that data goes</h2>
   <ul>
-    <li><strong>Onto your phone, and nowhere else.</strong> The app keeps one copy of what it last
+    <li><strong>Onto your phone, and nowhere else unless you send it.</strong> The app keeps one copy of what it last
       read in its own private storage, so that it opens instantly and works without a connection.
       Beside it, it keeps a history of your uploads' view counts &mdash; each upload's first week and
       the last ten days &mdash; so it can compare a new upload's start with earlier ones and notice an
       older one taking off again; and, when you change an upload's title, the old and new title with
-      the views an hour either side, so it can show whether the new one helped.</li>
+      the views an hour either side, so it can show whether the new one helped. It keeps a record of
+      what the app itself has changed on your channel, with the words it wrote over, so you can put them
+      back; your view targets; and, as a browser does, a cache of the pictures it has shown, which are
+      your thumbnails and the profile pictures beside comments and subscribers.</li>
+    <li><strong>To an app you pick, if you press Share.</strong> The app hands over the upload's title
+      and link, or a picture of its numbers that it drew on the phone, through Android's own share
+      sheet. Where that goes is up to you and the app you pick.</li>
     <li><strong>Out to a file, if you ask for it.</strong> Settings &rarr; Your numbers &rarr; Save
       your numbers writes the days the app has kept &mdash; one row per day for your channel and for
       each upload &mdash; to a file you pick yourself, through Android's own file picker. The app is
@@ -138,11 +171,13 @@
     <li><strong>There is no server.</strong> The developer has no copy of your data and no way to
       obtain one. Nothing is uploaded, synced, backed up or shared.</li>
     <li><strong>Nothing is sold, rented or passed to anyone</strong>, for advertising or for any
-      other purpose. There are no third-party SDKs for analytics, attribution, crash reporting or
-      advertising in the app.</li>
+      other purpose. There are no SDKs for analytics, attribution, crash reporting or advertising in
+      the app. The two Google libraries it does contain are Play services, to sign you in, and ML Kit, to
+      translate comments, described <a href="#translate">above</a>.</li>
     <li><strong>The only network connections</strong> the app makes are to Google's own
       <span class="small">googleapis.com</span> services to read your channel, to Google's image
-      servers to show your thumbnails, and to Google Play services to sign you in.</li>
+      servers to show your thumbnails, to Google Play services to sign you in, and to Google for ML
+      Kit: a language when you first translate it, and the reporting described above.</li>
   </ul>
 
   <h2>Limited use of Google user data</h2>
@@ -150,14 +185,14 @@
     <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services
     User Data Policy</a>, including its Limited Use requirements. In practice that means the data is
     used only to show you your own channel inside the app, on your device, and for nothing else.
-    It is never used for advertising, never sold, and never transferred to anyone except as needed
-    on your own device.</p>
+    It is never used for advertising, never sold, and never transferred to anyone, except where you do
+    it yourself by pressing Share or, on a comment, Google Translate.</p>
 
   <h2>Notifications</h2>
   <p>If you switch on the view notifications, the app checks your channel in the background at the
     interval you choose and shows a notification on your phone when a video or Short has gained
-    views, and, unless you switch them off, when an older upload takes off again or your scheduled
-    uploads are about to run out; and, unless you switch it off, a quiet notification for the first
+    views or you reach a view target you set, and, unless you switch them off, when an older upload
+    takes off again or your scheduled uploads are about to run out; and, unless you switch it off, a quiet notification for the first
     hour of each new upload, for which the app looks at that one upload every few minutes. The
     notification is built and shown on the phone itself; no push service is involved and
     no message leaves the device. The views notification is only a number (&ldquo;+23&rdquo;), and it
@@ -178,6 +213,12 @@
   <p>From version 1.32.0 the card also asks how much of that upload people watch &mdash; the average view
     duration and how far through it they get. Again the same permission, the same kind of report, at most
     twice a day per upload, kept on your phone and sent nowhere.</p>
+  <p>From version 1.53.0, once an upload has 30 views, its card also asks <strong>where in it people stop
+    watching</strong>: YouTube's own audience retention curve, a hundred points from the start to the end.
+    It is the same permission and one more report of the same kind, about the upload and not about any
+    person who watched it, asked for only while you have that card open and at most twice a day. It is
+    kept on your phone for up to 200 uploads, dropped for any upload your channel no longer has, deleted
+    when you sign out, and sent nowhere.</p>
 
   <h2>Your own notes</h2>
   <p>From version 1.19.0 you can write a note on any of your uploads &mdash; why it did what it did, a new
@@ -194,12 +235,16 @@
     the screen. The readings it takes are kept on your phone with the app's other readings, and the
     screen counts out loud how many calls it has made.</p>
 
-  <h2>The widget</h2>
-  <p>If you add YT Calendar's widget to your home screen, or to your lock screen on a phone that
-    allows it, it shows one number: today's new views, read from the copy already on your phone. It
-    names no upload. The widget fetches nothing itself, except when you tap its refresh button, which
-    makes the same read-only check the app makes when you open it. Anyone who can see your home
-    screen, or your lock screen, can see that number; remove the widget to stop that.</p>
+  <h2>The widgets</h2>
+  <p>If you add a YT Calendar widget to your home screen, or to your lock screen on a phone that
+    allows it, it shows what is already on your phone. The small one shows today's new views and your
+    view target, with that upload's title if the target is on one upload. <strong>Made taller, it also
+    names uploads</strong>: the one gaining most today, and the next one scheduled, which
+    <strong>isn't public yet</strong>; and it shows your subscriber count. The Bloom widget names today's
+    top uploads and the next one scheduled in the same way. The quick settings tile shows only the
+    number of new views. None of them fetches anything itself, except a widget whose refresh button you
+    tap, which makes the same read-only check the app makes when you open it. Anyone who can see your
+    screen can see what a widget shows; keep it small, or remove it, to stop that.</p>
 
   <h2>Keeping and deleting</h2>
   <ul>
@@ -207,8 +252,11 @@
       they pass ten days old, apart from each upload's first week, and a title change after a month.</li>
     <li>Comments and subscriber names are never written to that copy, or to any file: they are read
       when their screen is opened and are gone when the app closes.</li>
-    <li><strong>Sign out</strong> in the app deletes that copy and the history, and revokes the app's access to your
-      Google account at the same time.</li>
+    <li><strong>Sign out</strong> in the app revokes its access to your Google account and deletes that
+      copy, the history, your targets and, from version 1.53.0, everything else it kept about your
+      channel too: your notes, the record of what it changed, its answers about each upload, and the
+      cached pictures. Your settings in the app, such as which notifications are on, stay until you
+      uninstall it.</li>
     <li><strong>Uninstalling</strong> the app removes everything it stored.</li>
     <li>You can also withdraw the app's access at any time, with or without the app installed, at
       <a href="https://myaccount.google.com/connections">myaccount.google.com/connections</a>.</li>
