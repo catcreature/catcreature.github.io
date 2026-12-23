@@ -11,7 +11,7 @@
 <main>
   <header>
     <h1>Privacy policy</h1>
-    <p class="lede">YT Calendar for Android &middot; last updated 22 December 2026</p>
+    <p class="lede">YT Calendar for Android &middot; last updated 24 December 2026</p>
   </header>
 
   <div class="card">
@@ -21,8 +21,10 @@
       Google's own library for translating comments, which is part of the app, reports how it is used to
       Google (<a href="#translate">below</a>). Three things the app can change on your channel: the
       publish time of a draft, the title and description of an upload that has not gone out yet, and a
-      reply to a comment. You see each one before it is sent, and it asks for permission for each at the
-      moment you use it &mdash; never when you sign in. Signing out, or uninstalling the app, deletes
+      reply to a comment. You see each one before it is sent, with one exception you have to switch on
+      yourself: <a href="#autopilot">Autopilot</a>, which sets publish times by itself on the drafts you
+      have ticked for it. It asks for permission for each at the moment you use it &mdash; never when you
+      sign in. Signing out, or uninstalling the app, deletes
       everything it kept about your channel.</p>
   </div>
 
@@ -85,7 +87,18 @@
       uploads the day's view target would take, picks drafts and times for them, and may offer each a
       new title, made from titles and hashtags you have used before. You see every draft, every time and every
       new title beside the old one, and can change which draft goes where, before you press the button.
-      It never sends an upload, a day or a title you have not seen on that screen.</p>
+      It never sends an upload, a day or a title you have not seen on that screen. From version 1.55.0
+      <em>The week, decided</em> does the same for the days ahead.</p>
+      <p id="autopilot">From version 1.56.0 there is one way for a publish time to be set <strong>without you
+      pressing a button each time</strong>: <em>Autopilot</em>, on <em>The week, decided</em>. It is off until
+      you switch it on, and switching it on means ticking, one by one, the drafts it may use. After that the
+      app works out times for those drafts from your daily view target and sets them by itself, when it
+      refreshes or in the background every few hours, up to thirty hours before each one is due and never
+      with less than an hour's notice. It makes the one call described above and sets only the publish time:
+      it never sends a title or a description, never touches an upload you did not tick, and never one that
+      is already scheduled, public or unlisted. If you allow notifications it tells you every time, and the
+      notification has a button that switches it off. <em>What this app changed</em> lists every one.
+      Signing out switches it off and clears what you ticked.</p>
       <p>From version 0.52.0 the same permission is also used to change the <strong>title and
       description</strong> of an upload that has not gone out yet &mdash; one that is scheduled, or a
       draft &mdash; from <em>Titles and hashtags</em> on <em>Upcoming</em>, or from the
@@ -118,7 +131,8 @@
     and never deletes or edits a comment. The only things it ever writes are the publish time of a
     draft, the title and description of an upload that has not gone out yet, and a reply you typed.
     Some of that it can suggest &mdash; which draft goes on which day, a title or a hashtag you have
-    used before &mdash; but nothing is sent until you have seen it and pressed the button for it.</p>
+    used before &mdash; but nothing is sent until you have seen it and pressed the button for it,
+    except the publish times Autopilot sets on the drafts you ticked for it, if you have switched it on.</p>
 
   <p>The title and description the app offers you are worked out on the phone from your own
     uploads &mdash; the hashtags you use most across your last sixty released videos, and a
@@ -189,6 +203,8 @@
     it yourself by pressing Share or, on a comment, Google Translate.</p>
 
   <h2>Notifications</h2>
+  <p>If you switch on Autopilot, the app checks your channel in the background every few hours, whether or
+    not you want to hear about views, because that is when it works.</p>
   <p>If you switch on the view notifications, the app checks your channel in the background at the
     interval you choose and shows a notification on your phone when a video or Short has gained
     views or you reach a view target you set, and, unless you switch them off, when an older upload
