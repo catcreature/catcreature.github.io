@@ -19,9 +19,10 @@
       permission and keeps what it reads on your phone. There is no server, no account and no
       advertising, and nothing it reads leaves the phone unless you press the button that sends it.
       Google's own library for translating comments and for reading words in a picture, which is part of the app, reports how it is used to
-      Google (<a href="#translate">below</a>). Three things the app can change on your channel: the
-      publish time of a draft, the title and description of an upload that has not gone out yet, and a
-      reply to a comment. You see each one before it is sent, with one exception you have to switch on
+      Google (<a href="#translate">below</a>). Four things the app can change on your channel: the
+      publish time of a draft, the title and description of an upload that has not gone out yet, a
+      reply to a comment, and, if you hold the button for it, an upload can be <a href="#delete">deleted</a>.
+      You see each one before it is sent, with one exception you have to switch on
       yourself: <a href="#autopilot">Autopilot</a>, which sets publish times, and puts hashtags on titles, by
       itself. To know which hashtags are being used, the app also <a href="#around">looks at other people's
       public Shorts</a>. The <a href="#evening">evening call</a> lists what it would schedule and waits for
@@ -125,10 +126,16 @@
       twenty uploads at once: it shows you every title that would change, and what it would become,
       before anything is sent, and then makes that same one call per upload. It never changes an
       upload you have not seen on that screen.</p>
+      <p id="delete">From version 1.162.0 the same permission is used to <strong>delete an upload from YouTube</strong>, public or
+      not, when you ask for it. The screen shows which it is and what goes with it, and the button has to be held
+      down. After that nothing is sent for eight seconds, in which one touch stops it, and if you leave the app in
+      that time nothing is deleted. What YouTube has deleted cannot be brought back, by this app or by anyone. The
+      app never deletes anything by itself: Autopilot, the notifications and the widgets can't.
+      <em>What you&rsquo;ve changed here</em> keeps the title of what you deleted, on your phone.</p>
       <p>This is
-      the narrowest permission Google offers for any of that; it would also allow deleting videos and
-      changing uploads you never opened, which the app never does and has no screen for. If you
-      never schedule anything and never change any words, you are never asked for it, and the rest of
+      the narrowest permission Google offers for any of that; it would also allow changing uploads you never
+      opened, which the app never does and has no screen for. If you
+      never schedule anything, never change any words and never delete anything, you are never asked for it, and the rest of
       the app works without it.</p></li>
     <li><strong>See, edit and permanently delete your YouTube videos, ratings, comments and
       captions</strong> (<span class="small">youtube.force-ssl</span>) &mdash; asked for the first
@@ -142,9 +149,10 @@
   </ul>
   <p>It asks for nothing else. It does not read your Google profile beyond the channel, your email,
     your contacts, your files, your location, your other Google services, or anything belonging to
-    any channel that is not yours. It never uploads or deletes a video, never changes a thumbnail,
-    and never deletes or edits a comment. The only things it ever writes are the publish time of a
-    draft, the title and description of an upload that has not gone out yet, and a reply you typed.
+    any channel that is not yours. It never uploads a video, never changes a thumbnail,
+    and never deletes or edits a comment. The only things it ever does to your channel are to set the publish time of a
+    draft, to change the title and description of an upload that has not gone out yet, to post a reply you typed, and to
+    delete an upload you held the button down for.
     Some of that it can suggest &mdash; which draft goes on which day, a title or a hashtag you have
     used before &mdash; but nothing is sent until you have seen it and pressed the button for it,
     except what Autopilot sets by itself, described above, if you have switched it on.</p>
