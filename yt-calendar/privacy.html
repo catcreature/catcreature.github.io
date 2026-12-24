@@ -110,6 +110,11 @@
       <em>What this app changed</em> lists every change with the title as it was, and puts it back if you ask.
       Signing out switches it off. If you switched it on before version 1.137.0 by ticking drafts, it still has
       only the ones you ticked.</p>
+      <p id="nextday">From version 1.165.0 there is a smaller switch beside it, <em>Auto schedule the next day</em>, off until you
+      switch it on. Once an evening, at the hour you choose, the app gives the next day&rsquo;s Shorts their times, and their
+      hashtags and numbers if you leave that on, in the same way and within the same limits as Autopilot, and shows you
+      the list in a notification that has a button to stop it. It sets nothing beyond that day. If the phone was off in the
+      evening, it does so at the next check in the morning.</p>
       <p id="evening">From version 1.74.0, if you have notifications on, <em>the evening call</em> can ask you once an
       evening about the next day: the notification names each draft and its time, and has a button that says yes.
       Pressing it schedules exactly the ones it named, by the same single call, and nothing happens if you
@@ -141,8 +146,9 @@
       captions</strong> (<span class="small">youtube.force-ssl</span>) &mdash; asked for the first
       time you open a comment screen or answer a comment. YouTube hands comments to nothing narrower:
       this one permission is needed even to <em>read</em> them, which is why the app could not show
-      them at all before. It is used for exactly two things: reading the comments on your uploads
-      while you have one of those screens open, and posting a reply you typed, as your channel. The
+      them at all before. It is used for exactly two things: reading the comments on your uploads,
+      while you have one of those screens open or for the notification described <a href="#wrote">below</a>, and posting a
+      reply you typed, as your channel. The
       app never edits or deletes a comment, never rates anything, and never touches a video with it,
       and it has no screen that could. Comments are still never stored. If you never open a comment
       screen, you are never asked for it.</li>
@@ -175,9 +181,12 @@
   <h2 id="clip">A clip you haven't uploaded, and words in a picture</h2>
   <p>From version 1.147.0 you can hand the app a video that is on your phone, by sharing it to the app or picking
     it. The app is given that one file. It looks through it <strong>on your phone</strong>, for its length, its
-    shape, how much happens when and whether it has sound, and says what it found. The video is not copied and not
-    sent anywhere, and nothing of it is kept. A button hands it on to YouTube's own app, or one you pick, to be
+    shape, how much happens when and whether it has sound, and says what it found. The video is not
+    sent anywhere. A button hands it on to YouTube's own app, or one you pick, to be
     uploaded there; the app uploads nothing itself.</p>
+  <p>From version 1.171.0 the app can cut such a clip, on your phone, where you or it have set its beginning and its end. Your own
+    file is only read and stays as it is. The cut one is a new file in the app&rsquo;s temporary storage: it goes only where you
+    send it, the next one you cut replaces it, and signing out deletes it.</p>
   <p>From version 1.155.0 it can read words out of a picture &mdash; a score on the screen, for a title &mdash;
     from such a clip or from the picture YouTube has of one of your uploads. That is done on your phone by
     Google's text recognition, which is part of Google Play services; the picture is not sent anywhere. Like the
@@ -245,7 +254,8 @@
       ML Kit, to translate comments, described above.</li>
     <li><strong>The only network connections</strong> the app makes are to Google's own
       <span class="small">googleapis.com</span> services to read your channel, to Google's image
-      servers to show your thumbnails, to Google Play services to sign you in, and to Google for ML
+      servers to show your thumbnails, to Google Play services to sign you in, to YouTube&rsquo;s player when you
+      <a href="#film">watch one of your uploads in the app</a>, and to Google for ML
       Kit: a language when you first translate it, and the reporting described above.</li>
   </ul>
 
@@ -274,6 +284,12 @@
     <em>Keep today on the lock screen</em> (1.64.0) is a notification that stays, with today&rsquo;s views against your
     target; it is off until you turn it on.</p>
 
+  <p id="wrote">From version 1.164.0, if you have notifications on <strong>and</strong> have already allowed the app to read comments, it
+    looks about once an hour whether somebody has written under one of your uploads, and shows you what they wrote in a
+    notification, which you can answer there. Your answer is sent only when you press send. Of the comments it keeps
+    only the time of the newest it has told you about. A comment may be visible on your lock screen, as your phone&rsquo;s own
+    settings decide.</p>
+
   <h2>Where your views came from</h2>
   <p>From version 1.21.0 the app can show how YouTube splits your last 28 days of views between the Shorts
     feed, browse, search, suggested videos, links elsewhere and so on. This is one report from the
@@ -291,7 +307,9 @@
     you open the page it is on and at most about once a day: which countries your views come from, how your viewers divide by age, gender, device and whether they have
     subscribed (as shares, never as people), which words were typed into YouTube's search to find you, how many
     times your Shorts were shared, liked, saved to a playlist and written under and by which kinds of app they were shared,
-    and how your Shorts hold their viewers next to other videos as long, which YouTube gives as one figure. All of
+    how your Shorts hold their viewers next to other videos as long, which YouTube gives as one figure, how many of
+    those who were shown each Short stayed for it, also by country (1.163.0), and the names of the cities people watch
+    from, where YouTube names one (1.168.0). Where those cities lie is in the app already and is not looked up. All of
     it is kept on your phone, none of it says who anybody is, and signing out deletes it.</p>
   <p>From version 1.53.0, once an upload has 30 views, its card also asks <strong>where in it people stop
     watching</strong>: YouTube's own audience retention curve, a hundred points from the start to the end.
@@ -299,6 +317,22 @@
     person who watched it, asked for only while you have that card open and at most twice a day. It is
     kept on your phone for up to 200 uploads, dropped for any upload your channel no longer has, deleted
     when you sign out, and sent nowhere.</p>
+
+  <h2 id="film">Watching your uploads in the app</h2>
+  <p>From version 1.167.0 an upload that people can already watch can be played inside the app: by touching the picture on its
+    card, or <em>Watch it</em>. It plays in <strong>YouTube&rsquo;s own embedded player</strong>, which is loaded from YouTube at that
+    moment and at no other. YouTube then learns what it learns from any page that shows its player: your internet address, the
+    kind of phone and browser, which video was played, and that it was in this app;
+    <a href="https://policies.google.com/privacy">Google&rsquo;s privacy policy</a> covers that. The app uses the form of the
+    player YouTube offers for more privacy, tells it nothing about you, and deletes what it left on your phone when you
+    sign out. The curve beside it, of who stayed, is the one described above.</p>
+
+  <h2 id="first">The first picture of each Short</h2>
+  <p>From version 1.170.0 the app looks at the opening picture of each of your public Shorts, to tell the ones that begin on a
+    game&rsquo;s menu. It fetches them from Google&rsquo;s image servers, like every other picture it shows. The words on them are read
+    <strong>on your phone</strong>, as described under <a href="#clip">words in a picture</a>, and what is kept is whether it is a menu,
+    the words that said so, a sketch of its colours in forty-five squares, and what you told the app about it. All of that
+    stays on your phone and signing out deletes it.</p>
 
   <h2>Your own notes</h2>
   <p>From version 1.19.0 you can write a note on any of your uploads &mdash; why it did what it did, a new
@@ -350,7 +384,7 @@
     <li>The copy on your phone is replaced each time the app refreshes; the history drops readings as
       they pass ten days old, apart from each upload's first week, and a title change after a month.</li>
     <li>Comments and subscriber names are never written to that copy, or to any file: they are read
-      when their screen is opened and are gone when the app closes.</li>
+      when their screen is opened, or for a notification, and are gone when the app closes.</li>
     <li><strong>Sign out</strong> in the app revokes its access to your Google account and deletes that
       copy, the history, your targets and, from version 1.53.0, everything else it kept about your
       channel too: your notes, the record of what it changed, its answers about each upload, and the
