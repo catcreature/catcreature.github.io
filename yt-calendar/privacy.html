@@ -23,7 +23,8 @@
       publish time of a draft, the title and description of an upload that has not gone out yet, and a
       reply to a comment. You see each one before it is sent, with one exception you have to switch on
       yourself: <a href="#autopilot">Autopilot</a>, which sets publish times by itself on the drafts you
-      have ticked for it. It asks for permission for each at the moment you use it &mdash; never when you
+      have ticked for it. The <a href="#evening">evening call</a> lists what it would schedule and waits for
+      you to press yes. It asks for permission for each at the moment you use it &mdash; never when you
       sign in. Signing out, or uninstalling the app, deletes
       everything it kept about your channel.</p>
   </div>
@@ -99,6 +100,11 @@
       is already scheduled, public or unlisted. If you allow notifications it tells you every time, and the
       notification has a button that switches it off. <em>What this app changed</em> lists every one.
       Signing out switches it off and clears what you ticked.</p>
+      <p id="evening">From version 1.74.0, if you have notifications on, <em>the evening call</em> can ask you once an
+      evening about the next day: the notification names each draft and its time, and has a button that says yes.
+      Pressing it schedules exactly the ones it named, by the same single call, and nothing happens if you
+      don&rsquo;t. The button is there only once you have already allowed the app to schedule; before that it opens
+      the list in the app. Settings turns it off.</p>
       <p>From version 0.52.0 the same permission is also used to change the <strong>title and
       description</strong> of an upload that has not gone out yet &mdash; one that is scheduled, or a
       draft &mdash; from <em>Titles and hashtags</em> on <em>Upcoming</em>, or from the
@@ -214,7 +220,10 @@
     no message leaves the device. The views notification is only a number (&ldquo;+23&rdquo;), and it
     shows on your lock screen even if you have told your phone to hide notification content there;
     the others name the upload, so a video title may be visible on your lock screen too &mdash; the
-    switch is off until you turn it on.</p>
+    switch is off until you turn it on. From version 1.96.0 one control says how much of this you are told, from
+    nothing to everything, and from 1.93.0 none of it makes a sound between 23:00 and 08:00 unless you ask it to.
+    <em>Keep today on the lock screen</em> (1.64.0) is a notification that stays, with today&rsquo;s views against your
+    target; it is off until you turn it on.</p>
 
   <h2>Where your views came from</h2>
   <p>From version 1.21.0 the app can show how YouTube splits your last 28 days of views between the Shorts
@@ -250,6 +259,17 @@
     everywhere else. It reads nothing new about you, it sends nothing, and it stops the moment you leave
     the screen. The readings it takes are kept on your phone with the app's other readings, and the
     screen counts out loud how many calls it has made.</p>
+
+  <h2>What the app works out and keeps by itself</h2>
+  <p>From version 1.54.0 the app works out when to post and how many Shorts each day needs, from what is already on
+    your phone. All of that arithmetic happens on the phone and none of it is sent anywhere. So that it can go on doing
+    it, the phone also keeps: the days your daily target was met, the drafts you set aside, times you moved, hours you
+    asked it to keep out of and dates you said you would be away, the order of your front page, and which of the
+    app&rsquo;s own screens have been opened. Signing out deletes everything there about your channel.</p>
+  <p><em>Read it to me</em> (1.87.0) uses the text-to-speech voice already on your phone. The app uses only a voice that
+    works without the internet; if there is none, it shows you the words instead. <em>Your year</em>,
+    <em>What&rsquo;s coming</em> and the other cards to share are drawn on the phone, and leave it only when you
+    choose where in Android&rsquo;s own share sheet.</p>
 
   <h2>The widgets</h2>
   <p>If you add a YT Calendar widget to your home screen, or to your lock screen on a phone that
