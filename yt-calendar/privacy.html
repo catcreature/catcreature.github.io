@@ -18,12 +18,13 @@
     <p><strong>In one paragraph:</strong> YT Calendar reads your own YouTube channel with your
       permission and keeps what it reads on your phone. There is no server, no account and no
       advertising, and nothing it reads leaves the phone unless you press the button that sends it.
-      Google's own library for translating comments, which is part of the app, reports how it is used to
+      Google's own library for translating comments and for reading words in a picture, which is part of the app, reports how it is used to
       Google (<a href="#translate">below</a>). Three things the app can change on your channel: the
       publish time of a draft, the title and description of an upload that has not gone out yet, and a
       reply to a comment. You see each one before it is sent, with one exception you have to switch on
-      yourself: <a href="#autopilot">Autopilot</a>, which sets publish times by itself on the drafts you
-      have ticked for it. The <a href="#evening">evening call</a> lists what it would schedule and waits for
+      yourself: <a href="#autopilot">Autopilot</a>, which sets publish times, and puts hashtags on titles, by
+      itself. To know which hashtags are being used, the app also <a href="#around">looks at other people's
+      public Shorts</a>. The <a href="#evening">evening call</a> lists what it would schedule and waits for
       you to press yes. It asks for permission for each at the moment you use it &mdash; never when you
       sign in. Signing out, or uninstalling the app, deletes
       everything it kept about your channel.</p>
@@ -92,14 +93,22 @@
       <em>The week, decided</em> does the same for the days ahead.</p>
       <p id="autopilot">From version 1.56.0 there is one way for a publish time to be set <strong>without you
       pressing a button each time</strong>: <em>Autopilot</em>, on <em>The week, decided</em>. It is off until
-      you switch it on, and switching it on means ticking, one by one, the drafts it may use. After that the
-      app works out times for those drafts from your daily view target and sets them by itself, when it
-      refreshes or in the background every few hours, up to thirty hours before each one is due and never
-      with less than an hour's notice. It makes the one call described above and sets only the publish time:
-      it never sends a title or a description, never touches an upload you did not tick, and never one that
-      is already scheduled, public or unlisted. If you allow notifications it tells you every time, and the
-      notification has a button that switches it off. <em>What this app changed</em> lists every one.
-      Signing out switches it off and clears what you ticked.</p>
+      you switch it on. After that the app works out times from your daily view target and sets them by itself,
+      when it refreshes or in the background every few hours, up to two days before each one is due and never
+      with less than an hour's notice.</p>
+      <p>From version 1.137.0 switching it on is <strong>one yes to all of it</strong>, and the screen that asks
+      says so: it may then use every Short you have waiting, and every one you upload later, except the ones
+      you leave out. It leaves some alone by itself: one that has been out before, the same clip as one that is
+      out or scheduled, one with no title but a file&rsquo;s name, and one that is wide and so not a Short. In the
+      same call as the time it may put hashtags on a title that has none or too many, and give a name that
+      another of your uploads already has the next free number; and it may do the same to the title of a Short
+      that is <strong>already scheduled</strong>, whose time stays as it is. It changes no other word, no
+      description, and nothing that is public or unlisted, and it never moves or cancels anything. You can keep
+      it to the times and leave your titles as they are, on the hashtags page.
+      If you allow notifications it tells you every time, and the notification has a button that switches it off.
+      <em>What this app changed</em> lists every change with the title as it was, and puts it back if you ask.
+      Signing out switches it off. If you switched it on before version 1.137.0 by ticking drafts, it still has
+      only the ones you ticked.</p>
       <p id="evening">From version 1.74.0, if you have notifications on, <em>the evening call</em> can ask you once an
       evening about the next day: the notification names each draft and its time, and has a button that says yes.
       Pressing it schedules exactly the ones it named, by the same single call, and nothing happens if you
@@ -107,7 +116,7 @@
       the list in the app. Settings turns it off.</p>
       <p>From version 0.52.0 the same permission is also used to change the <strong>title and
       description</strong> of an upload that has not gone out yet &mdash; one that is scheduled, or a
-      draft &mdash; from <em>Titles and hashtags</em> on <em>Upcoming</em>, or from the
+      draft &mdash; from <em>Titles and hashtags</em> on <em>Upcoming</em>, the hashtags page, the pages for names, or the
       upload's own card. An upload that has already been public is not offered, and neither is an
       unlisted one. That call sends the title and description you typed and nothing else: the publish
       time and the privacy status are <em>not in the request at all</em>, so changing a scheduled
@@ -138,12 +147,35 @@
     draft, the title and description of an upload that has not gone out yet, and a reply you typed.
     Some of that it can suggest &mdash; which draft goes on which day, a title or a hashtag you have
     used before &mdash; but nothing is sent until you have seen it and pressed the button for it,
-    except the publish times Autopilot sets on the drafts you ticked for it, if you have switched it on.</p>
+    except what Autopilot sets by itself, described above, if you have switched it on.</p>
 
-  <p>The title and description the app offers you are worked out on the phone from your own
-    uploads &mdash; the hashtags you use most across your last sixty released videos, and a
-    description you have already written more than once. Nothing is generated, and nothing about
-    your channel is sent anywhere to produce them.</p>
+  <p>The titles and descriptions the app offers you are worked out on the phone from your own
+    uploads &mdash; words, hashtags and descriptions you have already used. Nothing is generated.</p>
+
+  <h2 id="around">Other people's public Shorts</h2>
+  <p>From version 1.105.0 the app can also look at which hashtags are on Shorts about the same thing as yours. It
+    does that with YouTube's own search: <strong>what it sends is one subject, the hashtag you use most
+    (&ldquo;valorant&rdquo;, say), and a span of days</strong>, with nothing about you or your channel beside it.
+    From the public titles, hashtags, view counts and channel sizes that come back it counts which hashtags
+    are used, and keeps that count on your phone. The titles and the channels are not kept. It happens when
+    you press the button for it, and, once the hashtags are Autopilot's to put on, about once a week by itself.
+    From 1.156.0 it can ask the same in the countries most of your views come from, so the country is sent as
+    well. <em>What is going far right now</em> (1.154.0) runs such searches while its page is open, for the
+    same subject alone and beside the words your titles say most (&ldquo;valorant clutch&rdquo;), and shows you what it
+    found, with the channel's name; nothing of it is kept.</p>
+
+  <h2 id="clip">A clip you haven't uploaded, and words in a picture</h2>
+  <p>From version 1.147.0 you can hand the app a video that is on your phone, by sharing it to the app or picking
+    it. The app is given that one file. It looks through it <strong>on your phone</strong>, for its length, its
+    shape, how much happens when and whether it has sound, and says what it found. The video is not copied and not
+    sent anywhere, and nothing of it is kept. A button hands it on to YouTube's own app, or one you pick, to be
+    uploaded there; the app uploads nothing itself.</p>
+  <p>From version 1.155.0 it can read words out of a picture &mdash; a score on the screen, for a title &mdash;
+    from such a clip or from the picture YouTube has of one of your uploads. That is done on your phone by
+    Google's text recognition, which is part of Google Play services; the picture is not sent anywhere. Like the
+    translation above it reports to Google on its own working, and not what it read.</p>
+  <p>To see whether the same clip has been out before, the app turns each of your uploads' pictures into one
+    number and compares the numbers. Those are kept on your phone and go when you sign out.</p>
 
   <h2 id="translate">Comments in another language</h2>
   <p>Under a comment that isn't in your phone's language the app offers <em>Translate</em>. Recognising
@@ -188,12 +220,21 @@
       out, uninstalling or a new phone. It only writes: the file goes where you put it and
       <strong>nothing is sent anywhere</strong>. A copy taken from a different channel is refused rather
       than merged, and putting one back replaces what is on the phone rather than mixing the two.</li>
+    <li><strong>A picture or a short film to share, if you ask for one.</strong> The cards, the poster and, from version
+      1.153.0, a film of your week are made on the phone from what is already on it. They wait in a passing folder
+      that Android empties by itself, and leave it only when you choose where in Android's own share sheet.</li>
+    <li><strong>Onto your lock screen, if you ask for it.</strong> From version 1.123.0 you can pick a picture and have
+      your day drawn on it, as the lock screen's wallpaper. The picture you pick stays in the app's own folder on
+      your phone until you pick another or uninstall the app, and is sent nowhere. Switched off, or signed out, the plain
+      picture goes back on the lock screen and nothing about your channel is left there. Anyone who
+      can see your phone can see what it says, as they can the widgets on a lock screen that allows them, and the
+      screen saver (1.122.0) that shows your day while the phone charges.</li>
     <li><strong>There is no server.</strong> The developer has no copy of your data and no way to
       obtain one. Nothing is uploaded, synced, backed up or shared.</li>
     <li><strong>Nothing is sold, rented or passed to anyone</strong>, for advertising or for any
       other purpose. There are no SDKs for analytics, attribution, crash reporting or advertising in
-      the app. The two Google libraries it does contain are Play services, to sign you in, and ML Kit, to
-      translate comments, described <a href="#translate">above</a>.</li>
+      the app. The two Google libraries it does contain are Play services, to sign you in and to read words in a picture, and
+      ML Kit, to translate comments, described above.</li>
     <li><strong>The only network connections</strong> the app makes are to Google's own
       <span class="small">googleapis.com</span> services to read your channel, to Google's image
       servers to show your thumbnails, to Google Play services to sign you in, and to Google for ML
@@ -238,6 +279,12 @@
   <p>From version 1.32.0 the card also asks how much of that upload people watch &mdash; the average view
     duration and how far through it they get. Again the same permission, the same kind of report, at most
     twice a day per upload, kept on your phone and sent nowhere.</p>
+  <p>From versions 1.119.0 to 1.157.0 the same permission answers a few more questions about the channel as a whole, each when
+    you open the page it is on and at most about once a day: which countries your views come from, how your viewers divide by age, gender, device and whether they have
+    subscribed (as shares, never as people), which words were typed into YouTube's search to find you, how many
+    times your Shorts were shared, liked, saved to a playlist and written under and by which kinds of app they were shared,
+    and how your Shorts hold their viewers next to other videos as long, which YouTube gives as one figure. All of
+    it is kept on your phone, none of it says who anybody is, and signing out deletes it.</p>
   <p>From version 1.53.0, once an upload has 30 views, its card also asks <strong>where in it people stop
     watching</strong>: YouTube's own audience retention curve, a hundred points from the start to the end.
     It is the same permission and one more report of the same kind, about the upload and not about any
@@ -266,6 +313,14 @@
     it, the phone also keeps: the days your daily target was met, the drafts you set aside, times you moved, hours you
     asked it to keep out of and dates you said you would be away, the order of your front page, and which of the
     app&rsquo;s own screens have been opened. Signing out deletes everything there about your channel.</p>
+  <p><em>Tell it</em> (1.143.0) takes a sentence, typed or, if you press the microphone, spoken. Speech is turned into
+    words by the speech service your phone already has, which on most phones is Google's and has its own policy; the
+    app asks it to work offline where it can, gets only the words, and has no permission to use the microphone
+    itself. What you ask is worked out on the phone.</p>
+  <p>The bars and buttons catch the light as you tilt the phone (1.158.0). That reads the phone's own motion sensor
+    while the app is open; nothing of it is kept or sent.</p>
+  <p>So that Autopilot is not put to sleep, the app may ask you to let it run in the background without
+    Android's battery limits. You can say no, and it works all the same, only later.</p>
   <p><em>Read it to me</em> (1.87.0) uses the text-to-speech voice already on your phone. The app uses only a voice that
     works without the internet; if there is none, it shows you the words instead. <em>Your year</em>,
     <em>What&rsquo;s coming</em> and the other cards to share are drawn on the phone, and leave it only when you
