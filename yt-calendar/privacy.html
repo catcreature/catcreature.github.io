@@ -11,7 +11,7 @@
 <main>
   <header>
     <h1>Privacy policy</h1>
-    <p class="lede">YT Calendar for Android &middot; last updated 25 December 2026</p>
+    <p class="lede">YT Calendar for Android &middot; last updated 26 December 2026</p>
   </header>
 
   <div class="card">
@@ -24,7 +24,7 @@
       reply to a comment, and, if you hold the button for it, an upload can be <a href="#delete">deleted</a>.
       You see each one before it is sent, with one exception you have to switch on
       yourself: <a href="#autopilot">Autopilot</a>, or its smaller switch for <a href="#nextday">the next day
-      only</a>, which sets publish times, and puts hashtags on titles, by
+      only</a>, which sets publish times, and puts hashtags, or a title you have <a href="#turns">approved</a>, on uploads by
       itself, and which moves scheduled Shorts too if you <a href="#moves">switch that on as well</a>. To know which hashtags are being used, the app also <a href="#around">looks at other people's
       public Shorts</a>, by searching YouTube for the hashtag you use most. The <a href="#evening">evening
       call</a> lists what it would schedule and waits for you to press yes. It asks for permission for each at the moment you use it &mdash; never when you
@@ -54,7 +54,8 @@
       screen is open and <strong>never stored on your phone</strong>. Comments are read while you have a video's comment screen open, or
       the <em>To answer</em> list, which reads the newest comments on all of your uploads to show the
       ones you haven't replied to, and, if you have notifications on, about once an hour <a href="#wrote">to
-      tell you of a new one</a> &mdash; all of it needs the comments permission below. Comments are never
+      tell you of a new one</a> &mdash; all of it needs the comments permission below. From version 1.190.0 <em>Record this next</em> goes through
+      the comments <em>To answer</em> has just read, on your phone, for what two or more people ask about. Comments are never
       stored.</li>
     <li><strong>View YouTube Analytics reports for your YouTube content</strong>
       (<span class="small">yt-analytics.readonly</span>) &mdash; views and estimated watch time for
@@ -105,14 +106,20 @@
       out or scheduled, one with no title but a file&rsquo;s name, and one that is wide and so not a Short. In the
       same call as the time it may put hashtags on a title that has none or too many, and give a name that
       another of your uploads already has the next free number; and it may do the same to the title of a Short
-      that is <strong>already scheduled</strong>, whose time stays as it is. It changes no other word, no
+      that is <strong>already scheduled</strong>, whose time stays as it is. It changes no other word, but for
+      <a href="#turns">a title you have approved</a> for that very upload, no
       description, and nothing that is public or unlisted, and it never cancels anything. It moves a Short that is scheduled only if you
       <a href="#moves">switch that on as well</a>. You can keep
-      it to the times and leave your titles as they are, on the hashtags page.
+      it to the times and leave your titles as they are, on the hashtags page; a title you have approved still goes on until you take it back.
       If you allow notifications it tells you what it did in one message a day, added to each time it acts, and the message has a button that switches it off.
       <em>What this app changed</em> lists every change with the title as it was, and puts it back if you ask.
       Signing out switches it off. If you switched it on before version 1.137.0 by ticking drafts, it still has
       only the ones you ticked.</p>
+      <p id="turns">From version 1.190.0 <em>Two ways of a title</em> lets you word some of your drafts another way and say yes to
+      each wording. The app may put a beginning in the box, such as your own title as a question, and uses nothing you haven&rsquo;t
+      approved. While it is on, those drafts go out by turns with the title they had and the one you approved, in the same call that
+      sets the time, whether you press the button or Autopilot does it. A wording is used only on the upload you approved it for, and only while that upload
+      still has the title it had then. You can take a yes back until it is used, and <em>What this app changed</em> lists it afterwards.</p>
       <p id="moves">From version 1.188.0 <em>Move what is scheduled</em> shows you which of your scheduled Shorts would do better
       at another time or on another day, and why. Nothing moves until you press the button for it, or switch on <em>Let
       Autopilot move them</em>, which is off until you do. Then Autopilot may move up to five a day by itself: never one that goes
@@ -170,12 +177,14 @@
     draft, to move the publish time of a Short that is scheduled, to change the title and description of an upload that has not gone out yet, to post a reply you typed, and to
     delete an upload you held the button down for.
     Some of that it can suggest &mdash; which draft goes on which day, a title or a hashtag you have
-    used before &mdash; but nothing is sent until you have seen it and pressed the button for it,
+    used before, a first line for a description &mdash; but nothing is sent until you have seen it and pressed the button for it,
     except what Autopilot, or its switch for the next day, sets by itself, described above, if you have
     switched it on.</p>
 
   <p>The titles and descriptions the app offers you are worked out on the phone from your own
-    uploads &mdash; words, hashtags and descriptions you have already used. Nothing is generated.</p>
+    uploads &mdash; words, hashtags and descriptions you have already used. From version 1.190.0 it can also offer a first line for
+    a description, put together from the upload's own title, the hashtag you use most and your channel's name, and a beginning for
+    <a href="#turns">another way of a title</a>. No AI model writes any of it.</p>
 
   <h2 id="around">Other people's public Shorts</h2>
   <p>From version 1.105.0 the app can also look at which hashtags are on Shorts about the same thing as yours. It
@@ -198,6 +207,9 @@
     shape, how much happens when and whether it has sound, and says what it found. The video is not
     sent anywhere. A button hands it on to YouTube's own app, or one you pick, to be
     uploaded there; the app uploads nothing itself.</p>
+  <p>From version 1.190.0 it remembers what it found, to know the clip by when it comes back as a draft and to let one that needs mending
+    wait behind the others. For up to sixty clips it keeps the title you gave it, its length, whether it opens on a menu or gets going late,
+    when you showed it, and a few numbers that stand for what its pictures look like; not the video and no picture from it. That stays on your phone and signing out deletes it.</p>
   <p>From version 1.171.0 the app can cut such a clip, on your phone, where you or it have set its beginning and its end. Your own
     file is only read and stays as it is. The cut one is a new file in the app&rsquo;s temporary storage: it goes only where you
     send it, the next one you cut replaces it, and signing out deletes it. If you ask for it, the app puts a few words of yours over the start of that
@@ -372,7 +384,8 @@
   <p>From version 1.54.0 the app works out when to post and how many Shorts each day needs, from what is already on
     your phone. All of that arithmetic happens on the phone and none of it is sent anywhere. So that it can go on doing
     it, the phone also keeps: the days your daily target was met, the drafts you set aside, times you moved, scheduled Shorts you told it to leave where they are, hours you
-    asked it to keep out of and dates you said you would be away, the order of your front page, and which of the
+    asked it to keep out of and dates you said you would be away, the titles you <a href="#turns">approved</a> and how they did against the others, the one thing it suggested
+    each week, the order of your front page, and which of the
     app&rsquo;s own screens have been opened. Signing out deletes everything there about your channel.</p>
   <p><em>Tell it</em> (1.143.0) takes a sentence, typed or, if you press the microphone, spoken. Speech is turned into
     words by the speech service your phone already has, which on most phones is Google's and has its own policy; the
