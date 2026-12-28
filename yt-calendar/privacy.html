@@ -23,8 +23,8 @@
       publish time of a draft or of a Short that is already scheduled, the title and description of an upload that has not gone out yet, a
       reply to a comment, and, if you hold the button for it, an upload can be <a href="#delete">deleted</a>.
       You see each one before it is sent, with one exception you have to switch on
-      yourself: <a href="#autopilot">Autopilot</a>, or its smaller switch for <a href="#nextday">the next day
-      only</a>, which sets publish times, and puts hashtags, or a title you have <a href="#turns">approved</a>, on uploads by
+      yourself: <a href="#autopilot">Autopilot</a>, or its smaller switch for <a href="#nextday">the next
+      day</a>, which sets publish times, and puts hashtags, or a title you have <a href="#turns">approved</a>, on uploads by
       itself, and which moves scheduled Shorts too if you <a href="#moves">switch that on as well</a>. To know which hashtags are being used, the app also <a href="#around">looks at other people's
       public Shorts</a>, by searching YouTube for the hashtag you use most. The <a href="#evening">evening
       call</a> lists what it would schedule and waits for you to press yes. It asks for permission for each at the moment you use it &mdash; never when you
@@ -124,6 +124,11 @@
       you switch it on. After that the app works out times from your daily view target and sets them by itself,
       when it refreshes or in the background every few hours, up to two days before each one is due and never
       with less than an hour's notice.</p>
+      <p id="spot">From version 1.212.0 it also <strong>decides on the spot</strong>. Each time it looks, it works out on your phone whether
+      one more Short would help the target of the day that is running, and if so gives up to three more of your drafts a time that
+      same day, in the same way and within the same limits, never with less than an hour's notice. While the target isn't met and
+      another Short would still count, it looks about every half hour. The smaller switch below does this as well. It is on with either
+      of them until you switch off <em>Decide on the spot</em>, on the same page.</p>
       <p>From version 1.137.0 switching it on is <strong>one yes to all of it</strong>, and the screen that asks
       says so: it may then use every Short you have waiting, and every one you upload later, except the ones
       you leave out. It leaves some alone by itself: one that has been out before, the same clip as one that is
@@ -154,7 +159,8 @@
       switch it on. Once an evening, at the hour you choose, the app gives the next day&rsquo;s Shorts their times, and their
       hashtags and numbers if you leave that on, in the same way and within the same limits as Autopilot, and shows you
       the list in a notification that has a button to stop it. It sets nothing beyond that day. If the phone was off in the
-      evening, it does so at the next check in the morning.</p>
+      evening, it does so at the next check in the morning. From version 1.212.0 it also adds to the day that is running, up to
+      three Shorts a day, <a href="#spot">on the spot</a>.</p>
       <p id="evening">From version 1.74.0, if you have notifications on, <em>the evening call</em> can ask you once an
       evening about the next day: the notification names each draft and its time, and has a button that says yes.
       Pressing it schedules exactly the ones it named, by the same single call, and nothing happens if you
@@ -240,8 +246,8 @@
     wait behind the others. For up to sixty clips it keeps the title you gave it, its length, whether it opens on a menu or gets going late,
     when you showed it, and a few numbers that stand for what its pictures look like; not the video and no picture from it. That stays on your phone and signing out deletes it.</p>
   <p>From version 1.214.0 a clip that you <a href="#folder">upload with the app</a> is looked through in the same way, once, after it is up, to learn how your Shorts
-    open and which openings people stay for. For up to six hundred of them the app keeps the upload's id and length, whether it opens on a menu, when it gets going, when the most happens, how much
-    moves and how loud it is in the first second, and whether there are words on the screen at the start; not the video, no picture from it and not the words. It is held against how many people
+    open and which openings people stay for. For up to six hundred of them the app keeps the upload's id and length and when it read it, whether it opens on a menu, when it gets going, when the most happens, how much
+    moves and how loud it is in the first second, and whether there are words on the screen at the start, yours or the game's; not the video, no picture from it and not the words. It is held against how many people
     stayed, on your phone, is sent nowhere, and signing out deletes it.</p>
   <p>From version 1.171.0 the app can cut such a clip, on your phone, where you or it have set its beginning and its end. Your own
     file is only read and stays as it is. The cut one is a new file in the app&rsquo;s temporary storage: it goes only where you
@@ -333,7 +339,7 @@
   <h2>Notifications</h2>
   <p>If you switch on Autopilot, or its switch for the next day, the app checks your channel in the
     background every few hours, whether or not you want to hear about views, because that is when it
-    works.</p>
+    works, and about every half hour while the day's target isn't met and <a href="#spot">another Short would still count</a>.</p>
   <p>If you switch on the view notifications, the app checks your channel in the background at the
     interval you choose and shows a notification on your phone when a video or Short has gained
     views or you reach a view target you set, and, unless you switch them off, when an older upload
@@ -422,7 +428,7 @@
     your phone. All of that arithmetic happens on the phone and none of it is sent anywhere. So that it can go on doing
     it, the phone also keeps: the days your daily target was met, the drafts you set aside, times you moved, scheduled Shorts you told it to leave where they are, hours you
     asked it to keep out of and dates you said you would be away, the titles you <a href="#turns">approved</a> and how they did against the others, the one thing it suggested
-    each week, the day you began trying <em>Two a day, or four?</em> (1.191.0) if you did, the order of your front page, and which of the
+    each week, how many of the views it expected for a day did come (1.213.0), the day you began trying <em>Two a day, or four?</em> (1.191.0) if you did, the order of your front page, and which of the
     app&rsquo;s own screens have been opened. Signing out deletes everything there about your channel.</p>
   <p><em>Tell it</em> (1.143.0) takes a sentence, typed or, if you press the microphone, spoken. Speech is turned into
     words by the speech service your phone already has, which on most phones is Google's and has its own policy; the
