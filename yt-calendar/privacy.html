@@ -22,10 +22,10 @@
       Google (<a href="#translate">below</a>). Five things the app can do on your channel: upload private drafts that you have cut out of a video or picked in a <a href="#folder">folder</a>, those with their thumbnails, change the
       publish time of a draft or of a Short that is already scheduled, the title and description of an upload that has not gone out yet, a
       reply to a comment, and, if you hold the button for it, an upload can be <a href="#delete">deleted</a>.
-      You see each one before it is sent, with one exception you have to switch on
-      yourself: <a href="#autopilot">Autopilot</a>, or its smaller switch for <a href="#nextday">the next
+      You see each one before it is sent, with two exceptions you have to switch on
+      yourself. One uploads new videos from your folder as private drafts <a href="#takes">by itself</a>. The other is <a href="#autopilot">Autopilot</a>, or its smaller switch for <a href="#nextday">the next
       day</a>, which sets publish times, and puts hashtags, or a title you have <a href="#turns">approved</a>, on uploads by
-      itself, and which moves scheduled Shorts too if you <a href="#moves">switch that on as well</a>. To know which hashtags are being used, the app also <a href="#around">looks at other people's
+      itself, which gives a title to a Short that has none if you <a href="#names">switch that on</a>, and which moves scheduled Shorts too if you <a href="#moves">switch that on as well</a>. To know which hashtags are being used, the app also <a href="#around">looks at other people's
       public Shorts</a>, by searching YouTube for the hashtag you use most. The <a href="#evening">evening
       call</a> lists what it would schedule and waits for you to press yes. It asks for permission for each at the moment you use it &mdash; never when you
       sign in. Signing out, or uninstalling the app, deletes
@@ -90,13 +90,19 @@
     thumbnail has gone, and, until it is done, the address YouTube gave for the rest of it and the words sent with it. Signing out deletes that. It also counts how many uploads
     it has made today, and keeps when YouTube last said that your channel could take no more. It uses the same <span class="small">youtube</span> permission,
     asked for at that moment if you haven't given it.</p>
+  <p>From version 1.475.0 the app remembers the folder you used last, by its name and the way to it that Android gives, and looks into it when you open that page. From version 1.504.0
+    it also keeps, on your phone, the name of each file that couldn't be uploaded and why. Signing out deletes both.</p>
+  <p id="takes"><strong>Uploading by itself.</strong> From version 1.476.0 there is a switch, <em>Take new ones by itself</em>, and it is off until you turn it on. While it is on, the app looks into that
+    one folder about every three hours, also while the app is closed, and uploads the finished videos that are new there to your own channel, always as private drafts, with their words and
+    thumbnails, <strong>without showing you each one first</strong>. It does so over Wi-Fi, or over mobile data too if you allow that, and a notification says what it uploaded if you allow them. It never makes a video
+    public by itself: if Autopilot is on, that may then give the draft a publish time, as described below. Turning the switch off, or signing out, stops it.</p>
   <h2>Shorts from a video</h2>
   <p>From version 1.204.0 you can pick a video on your phone, and the app looks through its pictures and sound on the
     phone to find moments worth a Short. The video is only read. What you choose is cut into new files in the app's own
     storage. Nothing of it leaves the phone until you press <em>Upload</em>; then the files you chose, and the whole video if you
     left it switched on, go straight to your own YouTube channel, always as private, with the title you gave them, whether they are made for children, and
     the category of your newest upload. The cut files are deleted when you start another video, or the next time the app starts.
-    While it reads, cuts or uploads, a notification shows how far it is. The app never uploads by itself. It uses the
+    While it reads, cuts or uploads, a notification shows how far it is. Nothing you cut here is uploaded by itself. It uses the
     <span class="small">youtube</span> permission below, asked for at that moment if you haven't given it.</p>
   <p>There are two more permissions, each asked for only when you use the feature it is for:</p>
   <ul>
@@ -203,14 +209,14 @@
   </ul>
   <p>It asks for nothing else. It does not read your Google profile beyond the channel, your email,
     your contacts, your files (except one, or a folder of them, that you pick for it yourself), your location, your other Google
-    services, or anything of a channel that is not yours but what is public: <a href="#around">about its uploads</a>, and the counts of one channel <a href="#rival">you pick yourself</a>. It uploads nothing but what you send from <em>Shorts from a video</em> and <em>Upload a folder</em>, never changes the thumbnail of anything but what it has just uploaded from a folder,
+    services, or anything of a channel that is not yours but what is public: <a href="#around">about its uploads</a>, and the counts of one channel <a href="#rival">you pick yourself</a>. It uploads nothing but what you send from <em>Shorts from a video</em> and <em>Upload a folder</em>, and what is new in that folder if you let it <a href="#takes">by itself</a>, never changes the thumbnail of anything but what it has just uploaded from a folder,
     and never deletes or edits a comment. The only things it ever does to your channel are to upload those as private drafts, to set the publish time of a
     draft, to move the publish time of a Short that is scheduled or take off one that riding the wave set, to change the title and description of an upload that has not gone out yet, to post a reply you typed, and to
     delete an upload you held the button down for.
     Some of that it can suggest &mdash; which draft goes on which day, a title or a hashtag you have
     used before, a first line for a description &mdash; but nothing is sent until you have seen it and pressed the button for it,
-    except what Autopilot, or its switch for the next day, sets by itself, described above, if you have
-    switched it on.</p>
+    except what Autopilot, or its switch for the next day, sets by itself, and the drafts it takes from your <a href="#takes">folder</a>, described above, if you have
+    switched those on.</p>
 
   <p>The titles and descriptions the app offers you are worked out on the phone from your own
     uploads &mdash; words, hashtags and descriptions you have already used. From version 1.190.0 it can also offer a first line for
@@ -459,6 +465,14 @@
     each week, how many of the views it expected for a day did come (1.213.0), the day you began trying <em>Two a day, or four?</em> (1.191.0) if you did, the order of your front page, which of the
     app&rsquo;s own screens have been opened, and from version 1.360.0 when you last looked at the page of each of up to 120 Shorts. Signing out deletes everything there about your channel.
     From version 1.364.0 it also counts which of its screens you open at which part of the day, to offer them then. That count says nothing about your channel, is sent nowhere, and stays until you uninstall the app.</p>
+  <p id="names">From version 1.478.0 a switch that is off until you turn it on, <em>Names the ones without a title</em>, gives a title to a Short of yours that only has a file's name and has not gone out yet: the words
+    in its picture, read on the phone, or the next number of a series of yours. The titles it gave are kept on your phone, and you can put them back.</p>
+  <p>If you tell the app how many subscribers you want and by which day, it can set your daily view target from that (1.473.0). If you switch it on, it also tries things out by itself
+    where Autopilot may already decide: hours you haven't used yet, and one hashtag against another (1.479.0). <em>Do all of it for me</em> turns on every one of these switches, after it has listed them and you have
+    said yes; <em>Turn all of it off</em> turns them off again.</p>
+  <p>Each morning's estimate of how likely your target was is kept on your phone for 45 days (1.514.0), and deleted when you sign out. While the app sets your target, it reads your channel's daily views from
+    YouTube Analytics a few times a day, also while it is closed (1.532.0). While Autopilot is on, it reads there about every three days how many viewers stayed to watch each Short (1.536.0). Both are the same
+    figures, by the same permission, as when the app is open, and stay on your phone.</p>
   <p><em>Tell it</em> (1.143.0) takes a sentence, typed or, if you press the microphone, spoken. Speech is turned into
     words by the speech service your phone already has, which on most phones is Google's and has its own policy; the
     app asks it to work offline where it can, gets only the words, and has no permission to use the microphone
